@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SGE Refatorado | Módulos & POO</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <main class="container">
+        <header>
+            <h1>👥 Gestão Profissional de Clientes</h1>
+            <p>Refatoração com ES Modules e Programação Funcional</p>
+        </header>
+
+        <section class="form-container">
+            <form id="cliente-form">
+                <input type="text" id="nome" placeholder="Nome" required>
+                <input type="email" id="email" placeholder="E-mail" required>
+                <button type="submit" id="btn-salvar">Salvar Cliente</button>
+            </form>
+        </section>
+
+        <section class="stats-container">
+            <p>Total de Clientes: <span id="total-clientes">0</span></p>
+        </section>
+
+        <section class="list-container">
+            <ul id="lista-clientes"></ul>
+        </section>
+    </main>
+
+    <script type="module" src="js/apps.js"></script>
+</body>
+</html>
